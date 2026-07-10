@@ -1,0 +1,58 @@
+import type { Acupoint } from '../../types';
+
+export const ht: Acupoint[] = [
+  {
+    id: 'HT1', name: '极泉', pinyin: 'Jiquan', meridianId: 'HT',
+    locationText: '在腋窝顶点，腋动脉搏动处。',
+    locationPlain: '腋窝正中央，能摸到脉搏跳动的地方。',
+    howToFind: '手臂外展抬高，在腋窝最深处轻按，能感觉到脉搏跳动处即是。',
+    indications: ['心慌、胸闷', '肩臂疼痛、抬举不利', '腋下不适'],
+    isCommon: true, specialRoles: [],
+    coords: [{ view: 'front', x: 262, y: 205 }], verified: false,
+  },
+  {
+    id: 'HT3', name: '少海', pinyin: 'Shaohai', meridianId: 'HT',
+    locationText: '屈肘，在肘横纹内侧端与肱骨内上髁连线中点凹陷处。',
+    locationPlain: '手肘弯曲时，肘横纹内侧（小指一侧）尽头的凹陷处。',
+    howToFind: '把手肘弯曲，肘横纹内侧尽头、靠近骨头突起前方的凹陷处按压有酸胀感即是。',
+    indications: ['肘臂疼痛、麻木', '心痛、心悸', '腋胁部不适'],
+    isCommon: true, specialRoles: ['合穴'],
+    coords: [{ view: 'front', x: 286, y: 336 }], verified: false,
+  },
+  {
+    id: 'HT5', name: '通里', pinyin: 'Tongli', meridianId: 'HT',
+    locationText: '在前臂掌侧，腕横纹上1寸，尺侧腕屈肌腱的桡侧缘。',
+    locationPlain: '手腕内侧、小指一侧，腕横纹往手肘方向约一指宽处的筋边缘。',
+    howToFind: '手心向上，在小指侧摸到一条筋，从腕横纹沿此筋向手肘方向移约一指宽处即是。',
+    indications: ['心悸、心慌', '舌强、言语不利', '手腕无力'],
+    isCommon: true, specialRoles: ['络穴'],
+    coords: [{ view: 'front', x: 318, y: 425 }], verified: false,
+  },
+  {
+    id: 'HT6', name: '阴郄', pinyin: 'Yinxi', meridianId: 'HT',
+    locationText: '在前臂掌侧，腕横纹上0.5寸，尺侧腕屈肌腱的桡侧缘。',
+    locationPlain: '手腕内侧、小指一侧，腕横纹往手肘方向约半指宽处的筋边缘，比通里更靠近手腕。',
+    howToFind: '在通里与腕横纹之间取中点，靠近小指侧筋腱边缘按压有酸胀感处即是。',
+    indications: ['心悸、心痛', '盗汗', '吐血、衄血'],
+    isCommon: false, specialRoles: ['郄穴'],
+    coords: [{ view: 'front', x: 319, y: 432 }], verified: false,
+  },
+  {
+    id: 'HT7', name: '神门', pinyin: 'Shenmen', meridianId: 'HT',
+    locationText: '在腕掌侧横纹尺侧端，尺侧腕屈肌腱的桡侧凹陷处。',
+    locationPlain: '手腕内侧横纹上，靠小指一侧的凹陷处。',
+    howToFind: '手心向上，沿腕横纹从小指方向摸到一条筋，筋的内侧（拇指方向）凹陷处即是。',
+    indications: ['失眠、多梦', '心悸、健忘', '烦躁、焦虑'],
+    isCommon: true, specialRoles: ['原穴', '输穴'],
+    coords: [{ view: 'front', x: 320, y: 442 }], verified: false,
+  },
+  {
+    id: 'HT9', name: '少冲', pinyin: 'Shaochong', meridianId: 'HT',
+    locationText: '在手小指末节桡侧，距指甲角0.1寸。',
+    locationPlain: '小指指甲根部靠无名指一侧的边缘，指甲角旁约一粒米宽处。',
+    howToFind: '看小指指甲，靠近无名指一侧的指甲角旁边一点点的位置即是，常用于点刺放血。',
+    indications: ['心悸、心痛', '中风昏迷急救', '胸闷'],
+    isCommon: false, specialRoles: ['井穴'],
+    coords: [{ view: 'front', x: 334, y: 505 }], verified: false,
+  },
+];
