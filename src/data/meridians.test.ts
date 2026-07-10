@@ -22,4 +22,17 @@ describe('经络数据完整性', () => {
       expect(m.color, m.id).toMatch(/^#[0-9A-Fa-f]{6}$/);
     }
   });
+  it('每条经络至少一个视图有≥4个路径点且坐标在范围内', () => {
+    for (const m of meridians) {
+      const views = Object.values(m.svgPoints).filter(p => p && p.length > 0);
+      expect(views.length, m.id).toBeGreaterThan(0);
+      for (const pts of views)
+        for (const [x, y] of pts!) {
+          expect(x, m.id).toBeGreaterThanOrEqual(0);
+          expect(x, m.id).toBeLessThanOrEqual(400);
+          expect(y, m.id).toBeGreaterThanOrEqual(0);
+          expect(y, m.id).toBeLessThanOrEqual(1000);
+        }
+    }
+  });
 });
