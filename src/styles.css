@@ -29,6 +29,9 @@ body { font-family: system-ui, "Microsoft YaHei", sans-serif; color: #2b2b2b; ba
 .viewtabs button { padding: 6px 18px; border: 1px solid #d8ccb8; background: #fff; border-radius: 999px; cursor: pointer; }
 .viewtabs button.active { background: #4a3f30; color: #fff; border-color: #4a3f30; }
 .summary { text-align: center; font-size: 14px; color: #6b5d4f; padding: 0 12px 6px; }
+.calibrate { position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%);
+  background: #333; color: #fff; padding: 10px 14px; border-radius: 10px; font-size: 13px; z-index: 10; }
+.calibrate-btns { display: flex; gap: 8px; margin-top: 6px; }
 @media (max-width: 760px) {
   .mappage, .mappage:not(:has(.detail)) { grid-template-columns: 1fr; grid-template-rows: auto 1fr auto; height: 100dvh; }
   .mlist { display: flex; overflow-x: auto; border-right: none; border-bottom: 1px solid #e5ddd0; }
