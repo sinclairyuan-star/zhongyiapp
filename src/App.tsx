@@ -1,3 +1,5 @@
+import BodyMap from './map/BodyMap';
+
 export default function App() {
-  return <h1>经络学堂</h1>;
+  return <div style={{height:'90vh'}}><BodyMap view="front" /></div>;
 }
