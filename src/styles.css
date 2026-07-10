@@ -38,3 +38,14 @@ body { font-family: system-ui, "Microsoft YaHei", sans-serif; color: #2b2b2b; ba
   .mitem { flex: 0 0 auto; } .mmeta { display: none; }
   .detail { max-height: 45dvh; border-left: none; border-top: 1px solid #e5ddd0; }
 }
+.library { display: grid; grid-template-columns: 1fr; height: 100%; }
+.library:has(.detail) { grid-template-columns: 1fr 300px; }
+.library-main { overflow-y: auto; padding: 16px; }
+.library-bar { display: flex; gap: 8px; }
+.library-bar input { flex: 1; padding: 8px 12px; border: 1px solid #d8ccb8; border-radius: 8px; }
+.library-bar select { padding: 8px; border: 1px solid #d8ccb8; border-radius: 8px; background: #fff; }
+.library-count { font-size: 12px; color: #9a8c73; margin: 8px 0; }
+.library-list { list-style: none; padding: 0; }
+.library-list li { padding: 10px 8px; border-bottom: 1px solid #eee4d4; cursor: pointer; display: flex; gap: 8px; align-items: baseline; }
+.library-list li span { color: #8a8073; font-size: 13px; }
+.library-list li em { margin-left: auto; font-style: normal; font-size: 12px; color: #6b5d4f; }
