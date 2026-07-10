@@ -17,3 +17,21 @@ body { font-family: system-ui, "Microsoft YaHei", sans-serif; color: #2b2b2b; ba
 .unverified { font-size: 12px; color: #b0813b; background: #faf3e3; padding: 6px 8px; border-radius: 6px; margin-top: 8px; }
 .howto { background: #f2ede4; padding: 8px 10px; border-radius: 8px; margin-top: 6px; }
 .detail details { margin-top: 8px; color: #666; } .detail ul { padding-left: 20px; }
+.mappage { display: grid; grid-template-columns: 180px 1fr 300px; height: 100vh; }
+.mappage:not(:has(.detail)) { grid-template-columns: 180px 1fr; }
+.mlist { overflow-y: auto; border-right: 1px solid #e5ddd0; padding: 8px; }
+.mitem { display: flex; align-items: center; gap: 8px; width: 100%; padding: 8px; border: none;
+  background: none; cursor: pointer; border-radius: 8px; font-size: 14px; text-align: left; }
+.mitem.active { background: #efe7d8; font-weight: 600; }
+.mmeta { margin-left: auto; font-size: 12px; color: #9a8c73; }
+.mapcenter { display: flex; flex-direction: column; min-width: 0; }
+.viewtabs { display: flex; gap: 8px; padding: 10px; justify-content: center; }
+.viewtabs button { padding: 6px 18px; border: 1px solid #d8ccb8; background: #fff; border-radius: 999px; cursor: pointer; }
+.viewtabs button.active { background: #4a3f30; color: #fff; border-color: #4a3f30; }
+.summary { text-align: center; font-size: 14px; color: #6b5d4f; padding: 0 12px 6px; }
+@media (max-width: 760px) {
+  .mappage, .mappage:not(:has(.detail)) { grid-template-columns: 1fr; grid-template-rows: auto 1fr auto; height: 100dvh; }
+  .mlist { display: flex; overflow-x: auto; border-right: none; border-bottom: 1px solid #e5ddd0; }
+  .mitem { flex: 0 0 auto; } .mmeta { display: none; }
+  .detail { max-height: 45dvh; border-left: none; border-top: 1px solid #e5ddd0; }
+}
