@@ -40,7 +40,7 @@ export const rn: Acupoint[] = [
   {
     id: 'RN12', name: '中脘', pinyin: 'Zhongwan', meridianId: 'RN',
     locationText: '在上腹部，脐中上4寸，前正中线上。',
-    locationPlain: '肚脐与胸骨下端连线的中点，小腹正中线上。',
+    locationPlain: '肚脐与胸骨下端（心口窝）连线的中点，上腹部正中线上。',
     howToFind: '找到肚脐与胸骨下端（剑突）连线的中点，前正中线上按压有酸胀感处即是。',
     indications: ['胃痛、胃胀', '消化不良', '恶心呕吐'],
     isCommon: true, specialRoles: ['胃募穴', '八会穴(腑会)'],
