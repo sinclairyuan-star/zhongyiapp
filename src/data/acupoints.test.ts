@@ -33,4 +33,5 @@ describe('穴位数据完整性', () => {
         expect(c.y, p.id).toBeLessThanOrEqual(1000);
       }
   });
+  it('一期收录量达标', () => expect(acupoints.length).toBeGreaterThanOrEqual(100));
 });
