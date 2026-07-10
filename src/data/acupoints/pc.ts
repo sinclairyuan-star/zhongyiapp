@@ -14,7 +14,7 @@ export const pc: Acupoint[] = [
     id: 'PC6', name: '内关', pinyin: 'Neiguan', meridianId: 'PC',
     locationText: '在前臂掌侧，腕横纹上2寸，掌长肌腱与桡侧腕屈肌腱之间。',
     locationPlain: '手腕内侧正中，腕横纹往手肘方向约三指宽处，两条筋之间。',
-    howToFind: '手心向上，手腕横纹处并拢三指，食指落在处的两条筋之间按压有酸胀感即是。',
+    howToFind: '手心向上，从腕横纹起并拢三指（食中无名指）横放，食指边缘所在处的两条筋之间，按压有酸胀感即是。',
     indications: ['恶心、呕吐、晕车', '心悸、胸闷', '失眠', '胃痛'],
     isCommon: true, specialRoles: ['络穴', '八脉交会穴(通阴维脉)'],
     coords: [{ view: 'front', x: 310, y: 418 }], verified: false,
